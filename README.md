@@ -6,9 +6,9 @@
 
 ---
 
-### 🧭 About Me
-
-- 🧮 **Philosophy:** *First-principles thinking*
+<p align="center">
+ *First-principles thinking*
+</p>
 
 ---
 
