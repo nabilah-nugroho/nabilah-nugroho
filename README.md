@@ -8,11 +8,9 @@
 
 ### 🧭 About Me
 
-- 🧮 **Philosophy:** *First-principles thinking* — understanding how systems, neural networks, and linear algebra work under the hood before reaching for abstractions.
+- 🧮 **Philosophy:** *First-principles thinking*
 
 ---
-
-### 🚀 Tech Stack
 
 <details open>
 <summary><b>🧩 Languages</b></summary>
@@ -75,7 +73,6 @@
 
 ---
 
-### 📈 LeetCode Metrics
 
 <p align="center">
 
@@ -85,7 +82,7 @@
 
 ---
 
-### 🌐 Connect
+### Connect
 
 <p align="left">
   <a href="https://github.com/nabilah-nugroho"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
