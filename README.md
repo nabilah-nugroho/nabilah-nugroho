@@ -7,7 +7,7 @@
 ---
 
 <p align="center">
- *First-principles thinking*
+ First-principles thinking
 </p>
 
 ---
